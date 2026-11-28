@@ -650,3 +650,13 @@ p { margin: 0 0 1.1em; }
   .team-grid,
   .footer-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- Accessibility ---------- */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--teal-light);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
